@@ -23,21 +23,15 @@ description: Published Papers, Working Papers, and Works on Progress
 
 ## Work in progress
 
+- The Effect of Export Controls: Evidence from Japanese Customs Data (joint with and Rinki Ito, Daiji Kawaguchi, and Yukiko U. Saito) 
+
+
+
 - Automation under International Trade (joint with Simon Galle and Fernando Stipanicic)
 
 
 
 - Monopsony in a Two-sided Matching Market (joint with Suk Joon Son and Shintaro Yamaguchi)
-
-
-
-- Robots on Sale: The Effect of Investment Promotion on Robot Adoption and Employment. (joint with Daiji Kawaguchi and Yukiko U. Saito).
-
-<!--
-
-<p align="justify">We study the role of an investment promotion policy in adopting industrial robots and firm performances, notably employment. Combining the policy variation in the Tax Credit for Promoting Productivity-Enhancing Equipment Investment (TC-PPEI) in Japan and a newly collected Japanese firm-level longitudinal data on robot adoption, we find that the firms eligible for the TC-PPEI increased the adoption of robots. Our event-study analysis reveals that when firms adopt robots, they do not decrease the total number of workers but significantly increase it after 1-3 years of adoption event as well as sales. Our results suggest that adopting robots can be employment creating instead of destroying at the firm level.</p>
-
--->
 
 ## Selected Publications & Accepted Papers
 
@@ -52,3 +46,13 @@ description: Published Papers, Working Papers, and Works on Progress
 
 - Adachi, D., Nakata, H., Sawada, Y., & Sekiguchi, K. (2023). Adverse selection and moral hazard in corporate insurance markets: Evidence from the 2011 Thailand floods. *Journal of Economic Behavior & Organization*, *205*, 376-386. [https://doi.org/10.1016/j.jebo.2022.11.027](https://doi.org/10.1016/j.jebo.2022.11.027)
   - [Final working paper version](./assets/papers/Thai_insurance 221021.pdf).
+
+## Dormant projects
+
+- Robots on Sale: The Effect of Investment Promotion on Robot Adoption and Employment. (joint with Daiji Kawaguchi and Yukiko U. Saito).
+
+<!--
+
+<p align="justify">We study the role of an investment promotion policy in adopting industrial robots and firm performances, notably employment. Combining the policy variation in the Tax Credit for Promoting Productivity-Enhancing Equipment Investment (TC-PPEI) in Japan and a newly collected Japanese firm-level longitudinal data on robot adoption, we find that the firms eligible for the TC-PPEI increased the adoption of robots. Our event-study analysis reveals that when firms adopt robots, they do not decrease the total number of workers but significantly increase it after 1-3 years of adoption event as well as sales. Our results suggest that adopting robots can be employment creating instead of destroying at the firm level.</p>
+
+-->
